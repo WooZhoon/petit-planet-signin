@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body { width: 320px; margin: 0; padding: 12px; font: 13px/1.5 "Malgun Gothic", sans-serif; background: #1e2433; color: #eee; }
+  h1 { font-size: 15px; margin: 0 0 8px; color: #ffc46b; }
+  h2 { font-size: 13px; margin: 12px 0 4px; color: #ffc46b; }
+  .row { display: flex; gap: 6px; margin: 8px 0; }
+  button { background: #ffc46b; color: #1e2433; border: 0; border-radius: 6px; padding: 6px 12px; font-weight: bold; cursor: pointer; }
+  button.sub { background: #2c3449; color: #ddd; }
+  button:disabled { opacity: .5; }
+  .muted { color: #aaa; font-size: 12px; }
+  #status.ok { color: #6ee0a5; } #status.fail { color: #ff7a7a; } #status.login, #status.captcha { color: #ffb54d; }
+  ul { list-style: none; padding: 0; margin: 4px 0 0; max-height: 240px; overflow-y: auto; border-top: 1px solid #333; }
+  li { padding: 4px 0; border-bottom: 1px solid #2c3449; font-size: 12px; }
+  li small { color: #888; display: block; }
+</style>
+</head>
+<body>
+  <h1><span data-i18n="extName"></span> <span id="ver" class="muted"></span></h1>
+  <div id="status" class="muted" data-i18n="noRunYet"></div>
+  <div class="muted" data-i18n="periodNote"></div>
+  <div class="row">
+    <button id="run" data-i18n="btnRun"></button>
+    <button id="page" class="sub" data-i18n="btnPage"></button>
+  </div>
+  <h2 data-i18n="history"></h2>
+  <ul id="history"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>

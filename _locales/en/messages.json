@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "Petit Planet Auto Check-in (Unofficial)"
+  },
+  "extDesc": {
+    "message": "Automatically claims the HoYoLAB Petit Planet daily check-in using your browser login. Unofficial, not affiliated with HoYoverse."
+  },
+  "needLogin": {
+    "message": "Login required ($A$) — please log in to HoYoLAB",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "infoFail": {
+    "message": "Failed to load status: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "already": {
+    "message": "Already checked in ($A$, $B$ days total)",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      },
+      "b": {
+        "content": "$2"
+      }
+    }
+  },
+  "captcha": {
+    "message": "Captcha required — please check in manually on the event page"
+  },
+  "done": {
+    "message": "Checked in ($A$, $B$ days total)$C$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      },
+      "b": {
+        "content": "$2"
+      },
+      "c": {
+        "content": "$3"
+      }
+    }
+  },
+  "signFail": {
+    "message": "Check-in failed: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "error": {
+    "message": "Error: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "trig_install": {
+    "message": "Install"
+  },
+  "trig_startup": {
+    "message": "Startup"
+  },
+  "trig_auto": {
+    "message": "Auto"
+  },
+  "trig_manual": {
+    "message": "Manual"
+  },
+  "noRunYet": {
+    "message": "No runs yet"
+  },
+  "periodNote": {
+    "message": "Checks every hour and checks in if you haven't yet."
+  },
+  "btnRun": {
+    "message": "Check in now"
+  },
+  "btnPage": {
+    "message": "Open event page"
+  },
+  "history": {
+    "message": "History"
+  }
+}

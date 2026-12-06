@@ -1,0 +1,95 @@
+{
+  "extName": {
+    "message": "쁘띠플래닛 자동 출석 (비공식)"
+  },
+  "extDesc": {
+    "message": "HoYoLAB 쁘띠플래닛 일일 출석체크를 브라우저 로그인으로 자동 처리합니다. HoYoverse와 무관한 비공식 확장입니다."
+  },
+  "needLogin": {
+    "message": "로그인 필요 ($A$) — HoYoLAB에 로그인하세요",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "infoFail": {
+    "message": "정보 조회 실패: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "already": {
+    "message": "이미 출석함 ($A$, 누적 $B$일)",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      },
+      "b": {
+        "content": "$2"
+      }
+    }
+  },
+  "captcha": {
+    "message": "보안 인증(캡차) 요구됨 — 출석 페이지에서 직접 체크하세요"
+  },
+  "done": {
+    "message": "출석 완료 ($A$, 누적 $B$일)$C$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      },
+      "b": {
+        "content": "$2"
+      },
+      "c": {
+        "content": "$3"
+      }
+    }
+  },
+  "signFail": {
+    "message": "출석 실패: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "error": {
+    "message": "오류: $A$",
+    "placeholders": {
+      "a": {
+        "content": "$1"
+      }
+    }
+  },
+  "trig_install": {
+    "message": "설치"
+  },
+  "trig_startup": {
+    "message": "시작"
+  },
+  "trig_auto": {
+    "message": "자동"
+  },
+  "trig_manual": {
+    "message": "수동"
+  },
+  "noRunYet": {
+    "message": "아직 실행 기록 없음"
+  },
+  "periodNote": {
+    "message": "1시간마다 확인해서 안 했으면 출석합니다."
+  },
+  "btnRun": {
+    "message": "지금 출석"
+  },
+  "btnPage": {
+    "message": "출석 페이지 열기"
+  },
+  "history": {
+    "message": "기록"
+  }
+}
