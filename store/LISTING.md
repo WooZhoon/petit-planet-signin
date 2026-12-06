@@ -57,4 +57,4 @@ Automatically performs the daily check-in for the HoYoLAB Petit Planet event usi
 - 수집하는 데이터 항목: **인증 정보(Authentication information)** 체크 — HoYoLAB 로그인 세션(쿠키)으로 API를 호출하므로. 나머지는 체크하지 않음.
   - 애매하면 심사 반려 피드백 보고 조정. 쿠키를 읽거나 전송하지 않고 브라우저가 붙여 보내는 것만 쓰므로 "수집 안 함"으로 볼 여지도 있음.
 - 인증 3개 항목 모두 체크 (판매 안 함 / 무관한 용도 사용 안 함 / 신용 평가 등 사용 안 함)
-- 개인정보처리방침 URL: PRIVACY.md 공개 URL (GitHub 공개 저장소의 PRIVACY.md 또는 GitHub Pages)
+- 개인정보처리방침 URL: https://github.com/WooZhoon/petit-planet-signin/blob/main/PRIVACY.md
