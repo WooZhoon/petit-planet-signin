@@ -2,6 +2,8 @@
 
 HoYoLAB 쁘띠플래닛 일일 출석체크 자동화 크롬 확장 (Manifest V3). 한국어/영어 지원.
 
+**설치: [크롬 웹스토어](https://chromewebstore.google.com/detail/mgegegnojnckhieljbgkgefmbfjpnlin)**
+
 - 1시간마다 출석 상태를 확인해 미출석이면 출석
 - 브라우저의 HoYoLAB 로그인을 그대로 사용
 - 배지: 없음=정상, ?=로그인 필요, !=실패/캡차 (캡차는 우회하지 않음)

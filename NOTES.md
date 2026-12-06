@@ -24,3 +24,4 @@
 - 이름 "쁘띠플래닛 자동 출석 (비공식)" / "Petit Planet Auto Check-in (Unofficial)"
 - 제출 자료: store/LISTING.md, store/promo-440x280.png, PRIVACY.md, build.ps1 → dist/
 - 남은 것: 첫 출석 성공 확인 → 스크린샷 1280×800 → 개인정보처리방침 공개 URL → 업로드
+- 2026-12-06 크롬 웹스토어 게시됨: https://chromewebstore.google.com/detail/mgegegnojnckhieljbgkgefmbfjpnlin (ID mgegegnojnckhieljbgkgefmbfjpnlin). 웹스토어 대시보드는 Claude in Chrome으로 조작 불가(확장 스크립트 차단) → 사용자가 직접 입력.
